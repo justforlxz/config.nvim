@@ -10,7 +10,6 @@
     "lazyvim.plugins.extras.formatting.prettier",
     "lazyvim.plugins.extras.lang.clangd",
     "lazyvim.plugins.extras.lang.cmake",
-    "lazyvim.plugins.extras.lang.go",
     "lazyvim.plugins.extras.lang.json",
     "lazyvim.plugins.extras.lang.markdown",
     "lazyvim.plugins.extras.lang.toml",
@@ -23,7 +22,7 @@
   "install_version": 8,
   "news": {
     "NEWS.md": "11866",
-    "doc/news.txt": "25653"
+    "doc/news.txt": "32489"
   },
   "version": 8
 }
